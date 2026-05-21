@@ -1,0 +1,61 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Build artifacts
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Editor and OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa
+id_ed25519
+kaggle.json
+
+# Project artifacts
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.bin
+*.h5
+*.pkl
+*.joblib
+*.cache
+
+# Training outputs
+runs/
+outputs/
+logs/
+wandb/
+mlruns/
+
+# Large local datasets
+Fruits-Classification/
+Fruits-detection/
